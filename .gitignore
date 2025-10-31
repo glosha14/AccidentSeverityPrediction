@@ -1,0 +1,16 @@
+# Ignore large data and model files
+US_Accidents_March23.csv
+accident_severity_model.pkl
+
+# Ignore any temporary or cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.csv
+*.log
+
+# Ignore environment or IDE files
+.env
+.vscode/
+.DS_Store
